@@ -1,0 +1,9 @@
+{
+    "appInfo": {
+        "appName": "3DViewer-Dev.exe",
+        "exePath": "E:\\2026\\3DV\\3DViewer-Dev\\3DViewer-Dev.exe",
+        "windowTitle": "ViewerWindow",
+        "backend": "uia",
+        "launchMode": "start"
+    }
+}
